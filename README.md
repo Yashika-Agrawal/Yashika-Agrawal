@@ -23,9 +23,9 @@
 <!-- LAB:START -->
 | Area | Live Pulse |
 |---|---|
-| 🚀 **Active Repos** | [Engineering-playground](https://github.com/Yashika-Agrawal/Engineering-playground) · [RailRush](https://github.com/Yashika-Agrawal/RailRush) · [Ananta](https://github.com/Yashika-Agrawal/Ananta) |
-| 📝 **Latest Note** | [Readme](https://github.com/Yashika-Agrawal/Engineering-playground/blob/main/azure/ai-200/02-manage-container-images/readme.md) (`azure/ai-200/02-manage-container-images`) |
-| 🕒 **Latest Commit** | [`ec5daf5`](https://github.com/Yashika-Agrawal/Engineering-playground/commit/ec5daf57c36ad514c6ff524bf26b4eaaf4139913) docs: add documentation for container images and orchestration on A… (`Engineering-playground`) |
+| 🚀 **Active Repos** | [Ananta](https://github.com/Yashika-Agrawal/Ananta) · [Engineering-playground](https://github.com/Yashika-Agrawal/Engineering-playground) · [RailRush](https://github.com/Yashika-Agrawal/RailRush) |
+| 📝 **Latest Note** | [Readme](https://github.com/Yashika-Agrawal/Engineering-playground/blob/main/azure/ai-200/container-orchestration/readme.md) (`azure/ai-200/container-orchestration`) |
+| 🕒 **Latest Commit** | [`b8b0fe8`](https://github.com/Yashika-Agrawal/Ananta/commit/b8b0fe8f850cf0a742db610521109bc143888f7d) refactor: refine parallax glide and camera dolly in DepthScene (`Ananta`) |
 <!-- LAB:END -->
 
 ---
