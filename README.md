@@ -23,9 +23,9 @@
 <!-- LAB:START -->
 | Area | Live Pulse |
 |---|---|
-| 🚀 **Active Repos** | [Ananta](https://github.com/Yashika-Agrawal/Ananta) · [Engineering-playground](https://github.com/Yashika-Agrawal/Engineering-playground) · [RailRush](https://github.com/Yashika-Agrawal/RailRush) |
+| 🚀 **Active Repos** | [RailRush](https://github.com/Yashika-Agrawal/RailRush) · [Ananta](https://github.com/Yashika-Agrawal/Ananta) · [Engineering-playground](https://github.com/Yashika-Agrawal/Engineering-playground) |
 | 📝 **Latest Note** | [Readme](https://github.com/Yashika-Agrawal/Engineering-playground/blob/main/azure/ai-200/container-orchestration/readme.md) (`azure/ai-200/container-orchestration`) |
-| 🕒 **Latest Commit** | [`b8b0fe8`](https://github.com/Yashika-Agrawal/Ananta/commit/b8b0fe8f850cf0a742db610521109bc143888f7d) refactor: refine parallax glide and camera dolly in DepthScene (`Ananta`) |
+| 🕒 **Latest Commit** | [`183fd24`](https://github.com/Yashika-Agrawal/RailRush/commit/183fd2441c52ce5215d895246e5f22129a155bfe) feat: implement dynamic theme sync and enhance route network canvas… (`RailRush`) |
 <!-- LAB:END -->
 
 ---
