@@ -25,7 +25,7 @@
 |---|---|
 | 🚀 **Active Repos** | [Engineering-playground](https://github.com/Yashika-Agrawal/Engineering-playground) · [RailRush](https://github.com/Yashika-Agrawal/RailRush) · [Ananta](https://github.com/Yashika-Agrawal/Ananta) |
 | 📝 **Latest Note** | [CORS (Cross-Origin Resource Sharing)](https://github.com/Yashika-Agrawal/Engineering-playground/blob/main/backend/aspnet-core/cors.md) (`backend/aspnet-core`) |
-| 🕒 **Latest Commit** | [`e15ff9d`](https://github.com/Yashika-Agrawal/Engineering-playground/commit/e15ff9db257db7c75523c0330483ea38de2b633b) docs: explain CORS policy components and methods in aspnet-core gui… (`Engineering-playground`) |
+| 🕒 **Latest Commit** | [`76817c5`](https://github.com/Yashika-Agrawal/Engineering-playground/commit/76817c55201c4d562fc2910ba70640c3e37ece31) docs: update CORS guide with middleware ordering and redirect expla… (`Engineering-playground`) |
 <!-- LAB:END -->
 
 ---
