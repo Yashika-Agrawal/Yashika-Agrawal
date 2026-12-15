@@ -23,9 +23,9 @@
 <!-- LAB:START -->
 | Area | Live Pulse |
 |---|---|
-| 🚀 **Active Repos** | [RailRush](https://github.com/Yashika-Agrawal/RailRush) · [Engineering-playground](https://github.com/Yashika-Agrawal/Engineering-playground) · [Ananta](https://github.com/Yashika-Agrawal/Ananta) |
-| 📝 **Latest Note** | [Controlled vs Uncontrolled Inputs (and What e.target.value Means)](https://github.com/Yashika-Agrawal/Engineering-playground/blob/main/frontend/react/controlled-vs-uncontrolled-inputs.md) (`frontend/react`) |
-| 🕒 **Latest Commit** | [`c77d0a0`](https://github.com/Yashika-Agrawal/RailRush/commit/c77d0a015ab48dae26f44e41aba0e4f81675d06e) feat: add form validation and case-insensitive station search logic (`RailRush`) |
+| 🚀 **Active Repos** | [Engineering-playground](https://github.com/Yashika-Agrawal/Engineering-playground) · [RailRush](https://github.com/Yashika-Agrawal/RailRush) · [Ananta](https://github.com/Yashika-Agrawal/Ananta) |
+| 📝 **Latest Note** | [JavaScript Fetch API: Understanding the Response Object and Reading JSON](https://github.com/Yashika-Agrawal/Engineering-playground/blob/main/frontend/react/fetching-data-and-state.md) (`frontend/react`) |
+| 🕒 **Latest Commit** | [`2469485`](https://github.com/Yashika-Agrawal/Engineering-playground/commit/246948594200479d469d94ed518dd7ed1aa0ca4f) docs: update fetch API guide with response object and JSON details (`Engineering-playground`) |
 <!-- LAB:END -->
 
 ---
