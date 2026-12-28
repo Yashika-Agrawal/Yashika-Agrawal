@@ -23,9 +23,9 @@
 <!-- LAB:START -->
 | Area | Live Pulse |
 |---|---|
-| 🚀 **Active Repos** | [Engineering-playground](https://github.com/Yashika-Agrawal/Engineering-playground) · [RailRush](https://github.com/Yashika-Agrawal/RailRush) · [Ananta](https://github.com/Yashika-Agrawal/Ananta) |
+| 🚀 **Active Repos** | [RailRush](https://github.com/Yashika-Agrawal/RailRush) · [Engineering-playground](https://github.com/Yashika-Agrawal/Engineering-playground) · [Ananta](https://github.com/Yashika-Agrawal/Ananta) |
 | 📝 **Latest Note** | [Topic](https://github.com/Yashika-Agrawal/Engineering-playground/blob/main/hld/scale-from-zero-to-millions/_topic.md) (`hld/scale-from-zero-to-millions`) |
-| 🕒 **Latest Commit** | [`30ac9fd`](https://github.com/Yashika-Agrawal/Engineering-playground/commit/30ac9fd49ecb7b4fd7a48eeecf9db4a3576ed0fc) Add HLD Chapter 1 (Scale From Zero to Millions) revision notes (`Engineering-playground`) |
+| 🕒 **Latest Commit** | [`a441477`](https://github.com/Yashika-Agrawal/RailRush/commit/a4414778e1da6a8d967a514dd993de966ebf5d4e) feat: implement seat availability check and booking creation logic… (`RailRush`) |
 <!-- LAB:END -->
 
 ---
