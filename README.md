@@ -25,7 +25,7 @@
 |---|---|
 | 🚀 **Active Repos** | [RailRush](https://github.com/Yashika-Agrawal/RailRush) · [Engineering-playground](https://github.com/Yashika-Agrawal/Engineering-playground) · [Ananta](https://github.com/Yashika-Agrawal/Ananta) |
 | 📝 **Latest Note** | [ASP.NET Core Parameter Binding: [FromRoute], [FromQuery], and [FromBody]](https://github.com/Yashika-Agrawal/Engineering-playground/blob/main/languages/aspnet-core/fromroute-fromquery-frombody.md) (`languages/aspnet-core`) |
-| 🕒 **Latest Commit** | [`e5f3c03`](https://github.com/Yashika-Agrawal/RailRush/commit/e5f3c03c970e3d88147dd6d0a6cc26b18ec121ee) feat: add booking controller, DTOs, and Swagger UI integration (`RailRush`) |
+| 🕒 **Latest Commit** | [`dfccd05`](https://github.com/Yashika-Agrawal/RailRush/commit/dfccd057ec3aa0331131e526c81aa4ff7f130f5b) feat: add BookingController and update debugging documentation (`RailRush`) |
 <!-- LAB:END -->
 
 ---
