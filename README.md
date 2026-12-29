@@ -25,7 +25,7 @@
 |---|---|
 | 🚀 **Active Repos** | [RailRush](https://github.com/Yashika-Agrawal/RailRush) · [Engineering-playground](https://github.com/Yashika-Agrawal/Engineering-playground) · [Ananta](https://github.com/Yashika-Agrawal/Ananta) |
 | 📝 **Latest Note** | [Topic](https://github.com/Yashika-Agrawal/Engineering-playground/blob/main/hld/scale-from-zero-to-millions/_topic.md) (`hld/scale-from-zero-to-millions`) |
-| 🕒 **Latest Commit** | [`a441477`](https://github.com/Yashika-Agrawal/RailRush/commit/a4414778e1da6a8d967a514dd993de966ebf5d4e) feat: implement seat availability check and booking creation logic… (`RailRush`) |
+| 🕒 **Latest Commit** | [`d531a8c`](https://github.com/Yashika-Agrawal/RailRush/commit/d531a8cbee808dd70078f1528b2885de8ec2f37e) refactor: improve validation and seat assignment logic in booking c… (`RailRush`) |
 <!-- LAB:END -->
 
 ---
