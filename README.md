@@ -24,8 +24,8 @@
 | Area | Live Pulse |
 |---|---|
 | 🚀 **Active Repos** | [RailRush](https://github.com/Yashika-Agrawal/RailRush) · [Engineering-playground](https://github.com/Yashika-Agrawal/Engineering-playground) · [Ananta](https://github.com/Yashika-Agrawal/Ananta) |
-| 📝 **Latest Note** | [Topic](https://github.com/Yashika-Agrawal/Engineering-playground/blob/main/hld/scale-from-zero-to-millions/_topic.md) (`hld/scale-from-zero-to-millions`) |
-| 🕒 **Latest Commit** | [`d531a8c`](https://github.com/Yashika-Agrawal/RailRush/commit/d531a8cbee808dd70078f1528b2885de8ec2f37e) refactor: improve validation and seat assignment logic in booking c… (`RailRush`) |
+| 📝 **Latest Note** | [JavaScript Fetch API: Understanding the Response Object and Reading JSON](https://github.com/Yashika-Agrawal/Engineering-playground/blob/main/frontend/react/fetching-data-and-state.md) (`frontend/react`) |
+| 🕒 **Latest Commit** | [`6a759f9`](https://github.com/Yashika-Agrawal/RailRush/commit/6a759f9b572ffb2d490a9b7fc731aaf21d1f080b) feat: implement overlapping station check for seat availability in… (`RailRush`) |
 <!-- LAB:END -->
 
 ---
