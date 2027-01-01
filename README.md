@@ -23,9 +23,9 @@
 <!-- LAB:START -->
 | Area | Live Pulse |
 |---|---|
-| 🚀 **Active Repos** | [RailRush](https://github.com/Yashika-Agrawal/RailRush) · [Engineering-playground](https://github.com/Yashika-Agrawal/Engineering-playground) · [Ananta](https://github.com/Yashika-Agrawal/Ananta) |
+| 🚀 **Active Repos** | [Engineering-playground](https://github.com/Yashika-Agrawal/Engineering-playground) · [RailRush](https://github.com/Yashika-Agrawal/RailRush) · [Ananta](https://github.com/Yashika-Agrawal/Ananta) |
 | 📝 **Latest Note** | [Production Secrets & Safe Startup Migrations](https://github.com/Yashika-Agrawal/Engineering-playground/blob/main/devops/docker-and-reverse-proxy/production-secrets-and-migrations.md) (`devops/docker-and-reverse-proxy`) |
-| 🕒 **Latest Commit** | [`58cf0d4`](https://github.com/Yashika-Agrawal/RailRush/commit/58cf0d49c6ebefd4ef622d9fffcf280336209b04) feat: apply database migrations on startup and enforce required doc… (`RailRush`) |
+| 🕒 **Latest Commit** | [`4d1bf70`](https://github.com/Yashika-Agrawal/Engineering-playground/commit/4d1bf70a48a13e5b28e8964f52daf2bdbb57c2c4) feat: add interactive request journey diagram component and support… (`Engineering-playground`) |
 <!-- LAB:END -->
 
 ---
